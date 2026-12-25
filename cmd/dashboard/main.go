@@ -14,9 +14,9 @@ import (
 	"syscall"
 	"time"
 
-	"github.com/davralin/alertmanager-dashboard/internal/config"
-	"github.com/davralin/alertmanager-dashboard/internal/healthcheck"
-	"github.com/davralin/alertmanager-dashboard/internal/store"
+	"github.com/davralin-hermes/alertmanager-dashboard/internal/config"
+	"github.com/davralin-hermes/alertmanager-dashboard/internal/healthcheck"
+	"github.com/davralin-hermes/alertmanager-dashboard/internal/store"
 )
 
 var page = template.Must(template.New("dashboard").Funcs(template.FuncMap{

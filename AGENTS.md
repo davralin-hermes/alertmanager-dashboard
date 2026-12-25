@@ -49,13 +49,13 @@ The `provenance-receiver` and `provenance-dashboard` jobs exist only in `release
 `severity: CRITICAL,HIGH`, `ignore-unfixed: true`. Trivy scans publish SARIF for GitHub code scanning, but do not set `exit-code: '1'`; vulnerability tracking is handled through SARIF alerts rather than blocking PRs/releases.
 
 ### Weekly scan
-`weekly-scan.yml` scans `ghcr.io/davralin/alertmanager-dashboard-receiver:latest` and `ghcr.io/davralin/alertmanager-dashboard-dashboard:latest` every Sunday 09:00 UTC. It is independent of the release workflow and does not gate Monday's release.
+`weekly-scan.yml` scans `ghcr.io/davralin-hermes/alertmanager-dashboard-receiver:latest` and `ghcr.io/davralin-hermes/alertmanager-dashboard-dashboard:latest` every Sunday 09:00 UTC. It is independent of the release workflow and does not gate Monday's release.
 
 ### SBOM
 `sbom: true` on `docker/build-push-action` generates a Syft SBOM and attaches it as an OCI attestation alongside each image in GHCR. Inspect with:
 
 ```sh
-docker buildx imagetools inspect ghcr.io/davralin/alertmanager-dashboard-receiver:latest
+docker buildx imagetools inspect ghcr.io/davralin-hermes/alertmanager-dashboard-receiver:latest
 ```
 
 ### Containerfile HEALTHCHECK

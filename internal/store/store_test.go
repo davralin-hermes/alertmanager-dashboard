@@ -6,7 +6,7 @@ import (
 	"time"
 
 	"github.com/alicebob/miniredis/v2"
-	"github.com/davralin/alertmanager-dashboard/internal/alertmanager"
+	"github.com/davralin-hermes/alertmanager-dashboard/internal/alertmanager"
 	"github.com/redis/go-redis/v9"
 )
 

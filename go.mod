@@ -1,4 +1,4 @@
-module github.com/davralin/alertmanager-dashboard
+module github.com/davralin-hermes/alertmanager-dashboard
 
 go 1.27.5
 

@@ -21,8 +21,8 @@ The processes have different entrypoints, deployment surfaces, scaling concerns,
 
 Publish two release images:
 
-- `ghcr.io/davralin/alertmanager-dashboard-receiver`
-- `ghcr.io/davralin/alertmanager-dashboard-dashboard`
+- `ghcr.io/davralin-hermes/alertmanager-dashboard-receiver`
+- `ghcr.io/davralin-hermes/alertmanager-dashboard-dashboard`
 
 Build both images from `Containerfile` using the `receiver` and `dashboard` targets.
 
