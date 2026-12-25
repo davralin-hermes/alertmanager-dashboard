@@ -75,8 +75,8 @@ docker build -f Containerfile --target dashboard -t alertmanager-dashboard-dashb
 
 Published image names are:
 
-- `ghcr.io/davralin/alertmanager-dashboard-receiver`
-- `ghcr.io/davralin/alertmanager-dashboard-dashboard`
+- `ghcr.io/davralin-hermes/alertmanager-dashboard-receiver`
+- `ghcr.io/davralin-hermes/alertmanager-dashboard-dashboard`
 
 Final images are `scratch`, run as UID/GID `1000`, and use binary-backed
 container healthchecks.

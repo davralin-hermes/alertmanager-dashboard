@@ -6,7 +6,7 @@ import (
 	"sort"
 	"time"
 
-	"github.com/davralin/alertmanager-dashboard/internal/alertmanager"
+	"github.com/davralin-hermes/alertmanager-dashboard/internal/alertmanager"
 	"github.com/redis/go-redis/v9"
 )
 

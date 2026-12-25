@@ -12,10 +12,10 @@ import (
 	"syscall"
 	"time"
 
-	"github.com/davralin/alertmanager-dashboard/internal/alertmanager"
-	"github.com/davralin/alertmanager-dashboard/internal/config"
-	"github.com/davralin/alertmanager-dashboard/internal/healthcheck"
-	"github.com/davralin/alertmanager-dashboard/internal/store"
+	"github.com/davralin-hermes/alertmanager-dashboard/internal/alertmanager"
+	"github.com/davralin-hermes/alertmanager-dashboard/internal/config"
+	"github.com/davralin-hermes/alertmanager-dashboard/internal/healthcheck"
+	"github.com/davralin-hermes/alertmanager-dashboard/internal/store"
 )
 
 const maxWebhookBytes = 1 << 20
